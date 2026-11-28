@@ -1,4 +1,4 @@
-# Software Design & Architecture — Questions, Marks & Answers
+# Software Design — Questions & Answers
 
 ---
 
