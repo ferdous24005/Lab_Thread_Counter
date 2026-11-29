@@ -1,5 +1,5 @@
 # Software Design — Questions & Answers
-
+## UML Structural Diagrams link: https://ferdous24005.github.io/UML_Structural_Diagrams/
 ---
 
 ## Question 1 (2 Marks)
